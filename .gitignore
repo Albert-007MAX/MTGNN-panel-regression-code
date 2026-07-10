@@ -1,0 +1,63 @@
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Private inputs: do not publish empirical data, GIS layers, or identifiers
+data/*
+!data/README.md
+*.npz
+*.npy
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.pkl
+*.pickle
+*.h5
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.gpkg
+
+# Local training outputs and model artifacts
+outputs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.log
+
+# Publication safety: figures, reports, spatial rasters, archives, and local outputs
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.pdf
+*.tif
+*.tiff
+*.img
+*.asc
+*.geojson
+*.kml
+*.kmz
+*.zip
+*.7z
+*.rar
+results/
+predictions/
+figures/
+plots/
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# System files
+.DS_Store
+Thumbs.db
